@@ -1,0 +1,52 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261205162030
+Username: LAPTOP-6UA5RCK4\ishaa
+RunAs User: LAPTOP-6UA5RCK4\ishaa
+Configuration Name: 
+Machine: LAPTOP-6UA5RCK4 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\run_all.ps1
+Process ID: 16044
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\ishaa\Downloads\pd-wearable-multimodal\pd-wearable-multimodal\run_all_log.txt
+Python 3.12.10
+
+=== 1/3 installing packages ===
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+
+=== 2/3 speech notebook ===
+
+PS>TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> $global:?
+True
+**********************
+Windows PowerShell transcript end
+End time: 20261205162635
+**********************

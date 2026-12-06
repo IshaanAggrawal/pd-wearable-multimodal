@@ -1,0 +1,64 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261206105857
+Username: LAPTOP-6UA5RCK4\ishaa
+RunAs User: LAPTOP-6UA5RCK4\ishaa
+Configuration Name: 
+Machine: LAPTOP-6UA5RCK4 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File .\run_final.ps1
+Process ID: 30244
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\ishaa\Downloads\pd-wearable-multimodal\pd-wearable-multimodal\run_final_log.txt
+Python 3.12.10
+
+=== 1/4 packages ===
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+WARNING: Ignoring invalid distribution ~angchain-core (C:\Users\ishaa\AppData\Local\Programs\Python\Python312\Lib\site-p
+ackages)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+ackages)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+NVIDIA GPU present: True   PyTorch sees CUDA: True
+
+
+=== 2/4 wearable: 1D-CNN + Integrated Gradients ===
+
+
+
+=== 3/4 speech: spectrogram CNN + Grad-CAM ===
+
+
+
+=== 4/4 re-running both notebooks (saves all outputs) ===
+
+
+
+ALL DONE. Tell Claude 'done' - it will read the results and update the READMEs.
+**********************
+Windows PowerShell transcript end
+End time: 20261206111309
+**********************

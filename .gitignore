@@ -1,0 +1,6 @@
+data/
+results/
+__pycache__/
+*.pt
+.ipynb_checkpoints/
+INTERVIEW_PREP.md
